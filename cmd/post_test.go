@@ -383,7 +383,6 @@ func TestPost_ServerMode_CacheDir(t *testing.T) {
 	}
 }
 
-
 func TestPost_PayloadFormat(t *testing.T) {
 	var gotBody map[string]any
 	mux := http.NewServeMux()

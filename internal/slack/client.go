@@ -41,9 +41,9 @@ type Client interface {
 
 // PostMessageOptions holds parameters for chat.postMessage.
 type PostMessageOptions struct {
-	Channel        string          // explicit --channel flag value (name or ID)
-	UserID         string          // explicit --user flag value; opens a DM
-	DefaultChannel string          // profile.Channel fallback
+	Channel        string // explicit --channel flag value (name or ID)
+	UserID         string // explicit --user flag value; opens a DM
+	DefaultChannel string // profile.Channel fallback
 	Text           string
 	Username       string
 	IconEmoji      string
